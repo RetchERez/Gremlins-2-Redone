@@ -4,7 +4,9 @@ By **RetchERezzed**
 
 A balanced Vanilla+ quality-of-life hack for Gremlins 2: The New Batch (NES). Redone improves airborne controls, weapon access and shopping while preserving the original campaign and challenge. It is not an easy-mode patch.
 
-![Gameplay](media/Gremlins_2_Redone_v1.0_Gameplay.gif)
+![Weapon switching and firing gameplay](media/Gremlins_2_Redone_v1.0_Gameplay_Weapons.gif)
+
+Actual Stage 2-1 footage: firing both available weapons and cycling with Select. The earlier GIF is retained as an archived boss-intro clip, not a weapon demonstration.
 
 ## Download
 
@@ -48,6 +50,7 @@ Patched SHA-256:
 
 ## Verification and known limitations
 
+- R66 supplemental firing/rendering QA: all five native default weapons produced pixel-identical original/patched attack footage (96 consecutive frames per weapon). All five weapons also visibly fired after controller-only cycling on Stage 5-1. See [Weapon Rendering QA](Weapon_Rendering_QA.txt). Patch bytes are unchanged.
 - R65: all nine native password starts recreated from power-on with exact fixture RAM and save-state hashes.
 - Complete weapon cycles, held Select behavior, deterministic regression and mixed-input stress tests verified.
 - Native-funds consecutive shop purchases and cap/affordability checks verified. Paired original/patched tests verified upgraded life-loss recovery and targeted airborne movement.

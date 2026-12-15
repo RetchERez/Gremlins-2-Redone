@@ -1,0 +1,34 @@
+Gremlins 2: Redone v1.0 | R66 weapon rendering verification
+Tested release ROM CRC32 BA854AE9; patch binaries unchanged.
+
+Why this test was added:
+The initial GIF mostly captured a boss-room entrance animation. It did
+not demonstrate active projectile gameplay. It was unsuitable as the
+primary demonstration of weapon controls.
+
+Environment: FCEUX libretro (SVN) 1a4f550d, original and v1.0 patched
+USA ROMs, fresh power-on and normal native passwords; controller-only
+inputs. RAM was observed read-only. Save-state branches were used to
+compare idle and attack from identical native player positions. No RAM
+modifications or forced projectile creation.
+
+Verified:
+- Native stages GBQK, DXNH, NJTD, SHMC, NXRD represent weapon slots
+  4, 1, 0, 2, 3 respectively. Each weapon was tested with four
+  repeated B presses and releases over 96 frames on both original
+  and patched ROM. All 480 corresponding rendered frames were
+  pixel-identical, including visible projectiles.
+- In patched Stage 5-1 (NXRD), normal Select presses cycled all five
+  unlocked weapon slots. Each produced an active attack state and
+  visibly rendered projectiles; each test retained initial health.
+- New 8.0-second Stage 2-1 clip comes directly from a cold-boot,
+  native-password controller replay (no video overlay or edits).
+  It shows two available weapons being fired, lateral movement,
+  Select cycling and a jump; 120 sampled frames at 15 fps, 512x480
+  nearest-neighbor scale. Decoded GIF frames match source RGB
+  renderer pixels exactly. The earlier boss-intro GIF remains an
+  archive, not an example of combat.
+
+Unchanged: Original patch source/target identity, features and balance.
+The test does not exhaust weapon damage and range versus all enemies;
+full natural traversal of stages 4-2 and 5-1 remains unverified.
