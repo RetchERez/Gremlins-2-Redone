@@ -6,7 +6,7 @@ A balanced Vanilla+ quality-of-life hack for Gremlins 2: The New Batch (NES). Re
 
 ![Weapon switching and firing gameplay](media/Gremlins_2_Redone_v1.0_Gameplay_Weapons.gif)
 
-Actual Stage 2-1 footage: firing both available weapons and cycling with Select. The earlier GIF is retained as an archived boss-intro clip, not a weapon demonstration.
+Actual Stage 2-1 footage: firing both available weapons and cycling with Select.
 
 ## Download
 
