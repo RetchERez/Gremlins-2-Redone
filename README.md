@@ -1,2 +1,67 @@
-# Gremlins-2-Redone
-Gremlins 2: Redone v1.0 for NES. Vanilla+ controls, weapon cycling, shop improvements and upgraded health recovery. Patch only.
+# Gremlins 2: Redone v1.0
+
+By **RetchERezzed**
+
+A balanced Vanilla+ quality-of-life hack for Gremlins 2: The New Batch (NES). Redone improves airborne controls, weapon access and shopping while preserving the original campaign and challenge. It is not an easy-mode patch.
+
+![Gameplay](media/Gremlins_2_Redone_v1.0_Gameplay.gif)
+
+## Download
+
+[Download Gremlins 2: Redone v1.0](Gremlins_2_Redone_v1.0.zip) (IPS, BPS, readme and QA notes).
+
+## Features
+
+- Move more freely while attacking in midair without changing the original jump and platform mechanics.
+- Press **Select** to cycle weapons already unlocked through normal stage progression. One switch per fresh press, with guards during incompatible actions.
+- Buy multiple items in a single shop visit.
+- Prevent wasteful purchases when health, extra lives, balloons or upgrades are at their native caps.
+- Restore the correct four-heart maximum after losing a life when the health upgrade is retained.
+- Preserve native weapon progression, passwords, stages, enemies, bosses, graphics, music and shop prices. No global damage or drop-rate changes.
+
+## Installation
+
+1. Back up your own clean Gremlins 2: The New Batch (USA) NES ROM (393,232 bytes, including the iNES header).
+2. Extract the ZIP and apply **one** patch, preferably BPS, with a compatible ROM patcher.
+3. Confirm the patched checksum and begin a fresh game. Do not stack patch formats or reuse unmodified-ROM save states.
+
+| ROM | CRC32 |
+|---|---|
+| Original USA iNES | `2A85E450` |
+| Original payload (without header) | `0ED96F42` |
+| Redone v1.0 | `BA854AE9` |
+
+Original SHA-256:
+`504fddf8e5429c16632662c3a042c71532c692e8651a482208e2868f075dcac9`
+
+Patched SHA-256:
+`de0a892c6b4f8abb067c3c567fa7698347ef0cd9103588bdf3ae9b3891a885fa`
+
+## Gameplay screenshots
+
+![Stage 1-1](media/01_stage_1_airborne.png)
+![Stage 1-2](media/02_stage_1_2_enemies.png)
+![Stage 2-2](media/03_stage_2_platforms.png)
+![Stage 3-1](media/04_stage_3_combat.png)
+![Shop](media/05_shop.png)
+![Stage 5-1](media/06_final_stage_conveyors.png)
+
+## Verification and known limitations
+
+- R65: all nine native password starts recreated from power-on with exact fixture RAM and save-state hashes.
+- Complete weapon cycles, held Select behavior, deterministic regression and mixed-input stress tests verified.
+- Native-funds consecutive shop purchases and cap/affordability checks verified. Paired original/patched tests verified upgraded life-loss recovery and targeted airborne movement.
+- IPS/BPS rebuild equivalence verified; 241 PRG bytes changed, header and CHR preserved.
+- R65 tested in FCEUX libretro (SVN) 1a4f550d; earlier Mesen 2.2.1 testing retained. Physical hardware untested.
+- Normal routing advanced into Stages 4-2 and 5-1; complete natural traversal to their bosses remains unverified. Late boss combat, Fire Bow reward and ending verified from explicitly assisted-entry fixtures.
+- No confirmed release-blocking patch defect; no exhaustive campaign or enemy-specific drop certification.
+
+AI-assisted development and testing. The archive contains patches and documentation only; no ROM, BIOS, emulator or original game assets are distributed.
+
+## Credits
+
+RetchERezzed: project design and modifications.
+
+Original game: Sunsoft.
+
+Walkthrough and research references are included in readme.txt.
