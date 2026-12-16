@@ -1,0 +1,31 @@
+GREMLINS 2: REDONE v1.0 R67 AUTOMATED QA
+PASS: original source chain rebuild and R67 extension reproduced exact target.
+PASS: IPS/BPS roundtrip; BPS rejects incorrect source; unchanged header and CHR.
+PASS: full R65 suite rerun (nine passwords; 27 deterministic scenarios; 50 cycle presses; 16200 varied-input frames; 26 assisted shop cases; 83456 isolated machine cases; native shop transactions; movement and recovery).
+PASS: all four boss stages retain native weapon while Select is pulsed. Earlier bosses from original controller-derived TAS checkpoints; late bosses from assisted-entry lineage. Select has native gameplay effects; identical combat outcomes under spam are not asserted.
+PASS: native stage 2-2 to boss transition restores default weapon after earlier Select switch, using controller-derived original checkpoint; no RAM edits.
+PASS: approved GIF source frames unchanged (120/120 exact).
+PASS: extended 5-1 and 4-2 routes replayed twice with exact RAM and save-state hashes.
+
+See R67_QA_Summary.json for detailed observed values (private QA archive).
+
+R68 FINAL VERIFICATION (same exact R67 ROM, no new game code)
+PASS: FCEUX 2.2.2 original movie and standalone manual controller replay
+produce identical observed trace over 25400 frames.
+PASS: ALL 13 native progression transitions, including 4-2 -> Mohawk,
+5-1 -> final boss, and final-stage -> ending. Each was tested twice from
+an original controller-derived checkpoint with identical trace and final
+save-state SHA-256. All transitions retained nonzero health.
+PASS: Stage 4-2 controller-only progress from frame 20570 to Mohawk entry.
+PASS: Stage 5-1 controller-only adaptive input replay from frame 24100
+to final boss entry at frame 24684; independently replayed after search.
+PASS: Mohawk final combat phase and normal stage 5-1 progression from
+original controller-derived frame 21315 checkpoint; HP restored to 6.
+PASS: final boss concluding combat from original controller-derived frame
+24955 checkpoint, ending transition at 25369, ending screenshot at 25550;
+continued neutral input through 29400 without observed transition failure.
+LIMIT: original TAS does not replay the entire patched campaign exactly.
+Full natural R67 routes from late-stage starts were not completed by our
+automation. Earlier full boss victories were from assisted-entry fixtures.
+No physical hardware verification. R68_QA_Summary.json, controller inputs,
+and save-state hashes are in the separate private QA supplement.

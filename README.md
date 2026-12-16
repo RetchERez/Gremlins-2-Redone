@@ -1,4 +1,4 @@
-# Gremlins 2: Redone v1.0 (R67 candidate)
+# Gremlins 2: Redone v1.0
 
 By **RetchERezzed**
 
@@ -10,9 +10,9 @@ Actual Stage 2-1 footage: firing both available weapons and cycling with Select.
 
 ## Download
 
-**Private release candidate.** This supersedes the earlier R65 patch when approved for public release. The older ZIP remains only as a recoverable historical build.
+**Final v1.0 build (R67 code, R68 verification).** The older R65 and R67 candidate archives are historical and superseded.
 
-[Download corrected R67 candidate](Gremlins_2_Redone_v1.0_R67_Candidate.zip) (IPS, BPS, readme and QA notes).
+[Download Gremlins 2: Redone v1.0](Gremlins_2_Redone_v1.0_R67_Final.zip) (IPS, BPS, readme and QA notes).
 
 ## Features
 
@@ -58,8 +58,10 @@ Patched SHA-256:
 - Native-funds consecutive shop purchases and cap/affordability checks verified. Paired original/patched tests verified upgraded life-loss recovery and targeted airborne movement.
 - IPS/BPS rebuild equivalence verified; 258 PRG bytes changed, header and CHR preserved.
 - R67 reran the full R65 suite in FCEUX libretro (SVN) 1a4f550d; earlier Mesen 2.2.1 testing retained. Physical hardware untested.
-- Normal routing advanced into Stages 4-2 and 5-1; complete natural traversal to their bosses remains unverified. Late boss combat, Fire Bow reward and ending verified from explicitly assisted-entry fixtures.
-- R67 boss guard: all four boss stages retain their intended native weapon under repeated Select inputs. Earlier bosses tested from controller-derived clean-ROM checkpoints; late bosses from assisted-entry fixtures. Native boss re-equipping verified on a controller-driven transition. No confirmed release-blocking patch defect remains; natural late-stage boss entrances are not certified.
+- R68: FCEUX 2.2.2 reproduced the original controller movie across 25,400 observed frames. All 13 native progression transitions reproduced on R67 from original controller-derived checkpoints, twice with identical traces and final state hashes.
+- R68: controller-only late-stage checkpoint replays reached Mohawk and the final boss; Mohawk's concluding combat, reward/progression, and the final boss's concluding combat and ending also passed from controller-derived original checkpoints. No RAM writes or forced stage transitions in these tests.
+- R67 boss guard: all four boss stages retain their intended native weapon under repeated Select inputs; native boss re-equipping verified. Full earlier late boss victories used assisted-entry fixtures and are labeled as such.
+- No confirmed release-blocking patch defect remains. Full natural R67 routing from the starts of 4-2 and 5-1, an uninterrupted patched campaign, and physical hardware remain unverified. Original vanilla TAS inputs diverge on parts of the mod. See [final QA summary](R68_Final_QA.txt).
 
 AI-assisted development and testing. The archive contains patches and documentation only; no ROM, BIOS, emulator or original game assets are distributed.
 
