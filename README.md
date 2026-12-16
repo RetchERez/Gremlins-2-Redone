@@ -1,4 +1,4 @@
-# Gremlins 2: Redone v1.0
+# Gremlins 2: Redone v1.0 (R67 candidate)
 
 By **RetchERezzed**
 
@@ -10,12 +10,14 @@ Actual Stage 2-1 footage: firing both available weapons and cycling with Select.
 
 ## Download
 
-[Download Gremlins 2: Redone v1.0](Gremlins_2_Redone_v1.0.zip) (IPS, BPS, readme and QA notes).
+**Private release candidate.** This supersedes the earlier R65 patch when approved for public release. The older ZIP remains only as a recoverable historical build.
+
+[Download corrected R67 candidate](Gremlins_2_Redone_v1.0_R67_Candidate.zip) (IPS, BPS, readme and QA notes).
 
 ## Features
 
 - Move more freely while attacking in midair without changing the original jump and platform mechanics.
-- Press **Select** to cycle weapons already unlocked through normal stage progression. One switch per fresh press, with guards during incompatible actions.
+- Press **Select** to cycle weapons already unlocked through normal stage progression. One switch per fresh press, with guards during incompatible actions and all four boss encounters. Native stage entry restores the proper boss weapon.
 - Buy multiple items in a single shop visit.
 - Prevent wasteful purchases when health, extra lives, balloons or upgrades are at their native caps.
 - Restore the correct four-heart maximum after losing a life when the health upgrade is retained.
@@ -31,13 +33,13 @@ Actual Stage 2-1 footage: firing both available weapons and cycling with Select.
 |---|---|
 | Original USA iNES | `2A85E450` |
 | Original payload (without header) | `0ED96F42` |
-| Redone v1.0 | `BA854AE9` |
+| Redone v1.0 | `D2A4E6D7` |
 
 Original SHA-256:
 `504fddf8e5429c16632662c3a042c71532c692e8651a482208e2868f075dcac9`
 
 Patched SHA-256:
-`de0a892c6b4f8abb067c3c567fa7698347ef0cd9103588bdf3ae9b3891a885fa`
+`d879fb81b82ff8cfe5d4d24dbc5bc84e51bdf38942f5abcaa8a654fdbdb9cf56`
 
 ## Gameplay screenshots
 
@@ -50,14 +52,14 @@ Patched SHA-256:
 
 ## Verification and known limitations
 
-- R66 supplemental firing/rendering QA: all five native default weapons produced pixel-identical original/patched attack footage (96 consecutive frames per weapon). All five weapons also visibly fired after controller-only cycling on Stage 5-1. See [Weapon Rendering QA](Weapon_Rendering_QA.txt). Patch bytes are unchanged.
+- R66 supplemental firing/rendering QA: all five native default weapons produced pixel-identical original/patched attack footage (96 consecutive frames per weapon). All five weapons also visibly fired after controller-only cycling on Stage 5-1. See [Weapon Rendering QA](Weapon_Rendering_QA.txt). The 120 approved GIF source frames were rechecked against R67 and match exactly.
 - R65: all nine native password starts recreated from power-on with exact fixture RAM and save-state hashes.
 - Complete weapon cycles, held Select behavior, deterministic regression and mixed-input stress tests verified.
 - Native-funds consecutive shop purchases and cap/affordability checks verified. Paired original/patched tests verified upgraded life-loss recovery and targeted airborne movement.
-- IPS/BPS rebuild equivalence verified; 241 PRG bytes changed, header and CHR preserved.
-- R65 tested in FCEUX libretro (SVN) 1a4f550d; earlier Mesen 2.2.1 testing retained. Physical hardware untested.
+- IPS/BPS rebuild equivalence verified; 258 PRG bytes changed, header and CHR preserved.
+- R67 reran the full R65 suite in FCEUX libretro (SVN) 1a4f550d; earlier Mesen 2.2.1 testing retained. Physical hardware untested.
 - Normal routing advanced into Stages 4-2 and 5-1; complete natural traversal to their bosses remains unverified. Late boss combat, Fire Bow reward and ending verified from explicitly assisted-entry fixtures.
-- No confirmed release-blocking patch defect; no exhaustive campaign or enemy-specific drop certification.
+- R67 boss guard: all four boss stages retain their intended native weapon under repeated Select inputs. Earlier bosses tested from controller-derived clean-ROM checkpoints; late bosses from assisted-entry fixtures. Native boss re-equipping verified on a controller-driven transition. No confirmed release-blocking patch defect remains; natural late-stage boss entrances are not certified.
 
 AI-assisted development and testing. The archive contains patches and documentation only; no ROM, BIOS, emulator or original game assets are distributed.
 

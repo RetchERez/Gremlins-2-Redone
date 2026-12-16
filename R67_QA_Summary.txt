@@ -1,0 +1,10 @@
+GREMLINS 2: REDONE v1.0 R67 AUTOMATED QA
+PASS: original source chain rebuild and R67 extension reproduced exact target.
+PASS: IPS/BPS roundtrip; BPS rejects incorrect source; unchanged header and CHR.
+PASS: full R65 suite rerun (nine passwords; 27 deterministic scenarios; 50 cycle presses; 16200 varied-input frames; 26 assisted shop cases; 83456 isolated machine cases; native shop transactions; movement and recovery).
+PASS: all four boss stages retain native weapon while Select is pulsed. Earlier bosses from original controller-derived TAS checkpoints; late bosses from assisted-entry lineage. Select has native gameplay effects; identical combat outcomes under spam are not asserted.
+PASS: native stage 2-2 to boss transition restores default weapon after earlier Select switch, using controller-derived original checkpoint; no RAM edits.
+PASS: approved GIF source frames unchanged (120/120 exact).
+PASS: extended 5-1 and 4-2 routes replayed twice with exact RAM and save-state hashes.
+LIMIT: full normal routes to late bosses not shown.
+See R67_QA_Summary.json for detailed observed values (private QA archive).
